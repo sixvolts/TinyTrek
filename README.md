@@ -10,7 +10,7 @@ starts out locked and opens as you solve it.
   <img src="tinytrek-car.png" width="45%" alt="TinyTrek car">
 </p>
 
-It was built for an authorized, educational capture-the-flag event. The three
+It was built for an educational capture-the-flag event. The three
 challenges are the real thing rather than a simulation of one — a UDS diagnostic
 server on CAN FD, an AUTOSAR-style end-to-end CRC protecting the drive bus, and
 an in-kernel CAN gateway between the two — which is the point. What a team learns
